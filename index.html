@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Devender Singh — I bring people together | IIT Gandhinagar</title>
 <meta name="description" content="Devender Singh builds alumni communities, raises funds for students and brings people back together at IIT Gandhinagar.">
 <meta property="og:type" content="website">
@@ -18,7 +18,7 @@
 <style>
 :root{--bg:#f5f1e8;--bg2:#ece6d8;--ink:#1a1f1c;--mute:#7a7566;--body:#4a463c;--line:rgba(26,31,28,.12);--acc:#c15c2e;--acc2:#9c4520;--green:#1c3a2b;--cream:#f1ecdf;--hand:'Playpen Sans Deva',cursive}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-weight:300;overflow-x:hidden;cursor:none}
 a{color:inherit;text-decoration:none}
 em{font-style:italic;color:var(--acc)}
@@ -41,7 +41,7 @@ nav .links a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;heig
 nav .links a:hover::after{width:100%}
 @media(max-width:700px){nav .links a:not(.cv){display:none}}
 
-.hero{position:relative;height:100vh;min-height:620px;overflow:hidden}
+.hero{position:relative;height:100vh;height:100svh;min-height:620px;overflow:hidden}
 #net{position:absolute;inset:0;width:100%;height:100%}
 .hero-copy{position:absolute;left:6vw;bottom:12vh;pointer-events:none}
 .hero h1{font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(56px,11vw,170px);line-height:.95;letter-spacing:-.02em}
@@ -51,9 +51,8 @@ body.ready .hero h1 .ln span{transform:none}
 body.ready .hero h1 .ln:nth-child(2) span{transition-delay:.12s}
 .hero .kick{margin-bottom:28px}
 .hint{margin-top:30px;font-family:var(--hand);font-size:16px;color:var(--acc);transform:rotate(-1.5deg);transform-origin:left}
-.hero-meta{position:absolute;right:6vw;bottom:12vh;text-align:right;font-family:var(--hand);font-size:15px;color:var(--mute)}
+.hero-meta{position:absolute;right:6vw;bottom:12vh;text-align:right;font-family:var(--hand);font-size:15px;color:var(--mute);pointer-events:none}
 .hero-meta b{display:block;font-family:'Playfair Display',serif;font-size:44px;color:var(--ink);font-weight:500}
-@media(max-width:700px){.hero-meta{top:110px;bottom:auto}}
 
 .story{padding:22vh 0 18vh}
 .story-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:6vw;align-items:center}
@@ -65,6 +64,7 @@ body.ready .hero h1 .ln:nth-child(2) span{transition-delay:.12s}
 .portrait{border-radius:6px;overflow:hidden;aspect-ratio:4/5}
 .portrait img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transform:scale(1.08);transition:filter .8s,transform 1.2s}
 .portrait:hover img{filter:none;transform:scale(1)}
+@media(hover:none){.portrait img{filter:none;transform:none}}
 
 .hz{position:relative;border-top:1px solid var(--line)}
 .hz-in{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
@@ -75,7 +75,7 @@ body.ready .hero h1 .ln:nth-child(2) span{transition-delay:.12s}
 .track{display:flex;gap:2.4vw;padding:0 6vw;will-change:transform}
 .cardx{flex:0 0 min(60vw,720px);height:min(62vh,560px);border-radius:16px;padding:42px 44px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
 .cardx .bgword{position:absolute;right:-.04em;bottom:-.2em;font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(130px,17vw,260px);line-height:1;opacity:.09;pointer-events:none}
-.cardx .top{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.7;position:relative}
+.cardx .top{display:flex;justify-content:space-between;gap:12px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.7;position:relative}
 .cardx h3{font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(30px,3.4vw,50px);line-height:1.08;max-width:15ch;margin-top:18px;position:relative}
 .cardx .bottom{display:flex;gap:40px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;position:relative}
 .cardx .stat{font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(54px,6vw,96px);line-height:.95}
@@ -98,12 +98,12 @@ body.ready .hero h1 .ln:nth-child(2) span{transition-delay:.12s}
 @media(max-width:900px){.gens-head{grid-template-columns:1fr;gap:20px}}
 .gens h2{font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(36px,5vw,72px);line-height:1.05;margin-top:12px}
 .gens p.lead{color:var(--body);font-size:17px;line-height:1.7;max-width:44ch}
-#arcs{width:100%;margin-top:8vh;overflow:visible}
+#arcs{width:100%;margin-top:8vh;overflow:visible;display:block}
 #arcs .arc{fill:none;stroke:rgba(26,31,28,.22);stroke-width:1.2;transition:stroke .3s,stroke-width .3s}
 #arcs .arc.hi{stroke:var(--acc);stroke-width:2}
 #arcs .yr text{font-family:Inter;font-size:13px;fill:var(--mute);transition:fill .3s}
 #arcs .yr circle{fill:var(--ink);transition:fill .3s}
-#arcs .yr.hi text{fill:var(--acc)}
+#arcs .yr.hi text{fill:var(--acc);font-weight:500}
 #arcs .yr.hi circle{fill:var(--acc)}
 #arcs .yr{cursor:none}
 .gens .note{margin-top:3vh;font-family:var(--hand);font-size:15px;color:var(--mute);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
@@ -136,6 +136,60 @@ body.ready .hero h1 .ln:nth-child(2) span{transition-delay:.12s}
 .rv{opacity:0;transform:translateY(40px);transition:opacity 1s,transform 1.2s cubic-bezier(.19,1,.22,1)}
 .rv.in{opacity:1;transform:none}
 .mag{display:inline-flex;transition:transform .35s cubic-bezier(.19,1,.22,1)}
+
+/* ---------- Phones ---------- */
+@media(max-width:700px){
+  nav{padding:18px 6vw}
+  nav.scrolled{padding:14px 6vw}
+  .hero{min-height:560px}
+  .hero-copy{bottom:9vh;right:6vw}
+  .hero .kick{font-size:11px;line-height:1.6;margin-bottom:20px}
+  .hero h1{font-size:clamp(44px,13.5vw,84px)}
+  .hint{font-size:15px;margin-top:22px;max-width:30ch}
+  .hero-meta{top:92px;bottom:auto;left:6vw;right:auto;text-align:left;font-size:14px}
+  .hero-meta b{font-size:30px}
+
+  .story{padding:13vh 0 11vh}
+  .story-grid{gap:44px}
+  .lit{font-size:clamp(26px,7.4vw,36px);margin-top:18px}
+  .portrait{max-width:440px;aspect-ratio:4/4.6}
+
+  .hz-in{padding:11vh 0 4vh}
+  .hz-head{margin-bottom:4vh}
+  .hz-head h2{font-size:clamp(34px,9.5vw,48px)}
+  .track{gap:16px}
+  .cardx{padding:30px 26px;min-height:430px;border-radius:14px}
+  .cardx .top{font-size:11px}
+  .cardx h3{font-size:clamp(28px,8vw,38px);margin-top:14px}
+  .cardx .bottom{gap:18px;margin-top:30px}
+  .cardx .stat{font-size:clamp(50px,15vw,68px)}
+  .cardx p{font-size:15px}
+  .cardx .bgword{font-size:clamp(110px,36vw,170px)}
+
+  .gens{padding:11vh 0 9vh}
+  .gens h2{font-size:clamp(34px,9.5vw,48px)}
+  .gens p.lead{font-size:16px}
+  #arcs{margin:5vh auto 0;max-width:440px}
+  #arcs .yr text{font-size:17px}
+  #arcs .arc{stroke-width:1.5}
+  #arcs .arc.hi{stroke-width:2.6}
+  .gens .note{flex-direction:column;gap:4px;margin-top:2vh}
+
+  .impact{padding:11vh 0 9vh}
+  .impact .lit{font-size:clamp(26px,7.6vw,38px)}
+  .quote{padding:8vh 0 13vh}
+  .quote .mark{font-size:90px}
+  .quote blockquote{font-size:clamp(24px,6.8vw,34px);margin-top:20px}
+  .quote cite{font-size:19px;margin-top:26px}
+
+  .contact{padding:13vh 0 0;border-radius:24px 24px 0 0}
+  .contact h2{font-size:clamp(46px,13vw,72px)}
+  .c-row{margin-top:6vh}
+  .c-links{grid-template-columns:1fr;margin-top:7vh}
+  .c-links a{padding:22px 0}
+  .foot{flex-direction:column;align-items:flex-start;padding:5vh 0 calc(5vh + env(safe-area-inset-bottom,0px))}
+}
+
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -156,9 +210,9 @@ body.ready .hero h1 .ln:nth-child(2) span{transition-delay:.12s}
   <div class="hero-copy">
     <div class="kick">Alumni relations · Fundraising · Community — IIT Gandhinagar</div>
     <h1><span class="ln"><span>I bring people</span></span><span class="ln"><span><em>together.</em></span></span></h1>
-    <p class="hint">Move your cursor across the dots. Every connection you make stays.</p>
+    <p class="hint" id="hint">Move your cursor across the dots. Every connection you make stays.</p>
   </div>
-  <div class="hero-meta"><b id="conn">0</b>connections you've made</div>
+  <div class="hero-meta"><b id="conn">0</b><span id="connLbl">connections you've made</span></div>
 </section>
 
 <section class="story" id="story">
@@ -244,7 +298,7 @@ body.ready .hero h1 .ln:nth-child(2) span{transition-delay:.12s}
       <p class="lead rv">My work runs in every direction: seniors mentoring juniors, new graduates meeting the founding batches, and all of them staying close to the institute that shaped them.</p>
     </div>
     <svg id="arcs" viewBox="0 0 1000 340" aria-label="Arc diagram connecting IIT Gandhinagar batches from 2008 to 2026"></svg>
-    <div class="note"><span>From the founding batch of 2008 to today</span><span>Hover a year to see its connections</span></div>
+    <div class="note"><span>From the founding batch of 2008 to today</span><span id="arcHint">Hover a year to see its connections</span></div>
   </div>
 </section>
 
@@ -280,44 +334,63 @@ body.ready .hero h1 .ln:nth-child(2) span{transition-delay:.12s}
 
 <script>
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const touch = matchMedia('(hover: none)').matches;
 const dpr = Math.min(devicePixelRatio || 1, 2);
 const clamp = v => Math.min(Math.max(v, 0), 1);
 const seg = (p, a, b) => clamp((p - a) / (b - a));
 requestAnimationFrame(() => setTimeout(() => document.body.classList.add('ready'), 80));
 
-/* Cursor */
+/* Cursor (desktop only) */
 const cur = document.getElementById('cur');
-addEventListener('pointermove', e => { cur.style.left = e.clientX+'px'; cur.style.top = e.clientY+'px'; });
-document.querySelectorAll('a,.cardx').forEach(el => {
-  el.addEventListener('pointerenter', () => cur.classList.add('big'));
-  el.addEventListener('pointerleave', () => cur.classList.remove('big'));
-});
-const contactSec = document.getElementById('contact');
-contactSec.addEventListener('pointerenter', () => cur.classList.add('inv'));
-contactSec.addEventListener('pointerleave', () => cur.classList.remove('inv'));
+if (!touch){
+  addEventListener('pointermove', e => { cur.style.left = e.clientX+'px'; cur.style.top = e.clientY+'px'; });
+  document.querySelectorAll('a,.cardx').forEach(el => {
+    el.addEventListener('pointerenter', () => cur.classList.add('big'));
+    el.addEventListener('pointerleave', () => cur.classList.remove('big'));
+  });
+  const contactSec = document.getElementById('contact');
+  contactSec.addEventListener('pointerenter', () => cur.classList.add('inv'));
+  contactSec.addEventListener('pointerleave', () => cur.classList.remove('inv'));
+}
 
 /* Hero network: connections persist */
 (function(){
-  const c = document.getElementById('net'), x = c.getContext('2d'), out = document.getElementById('conn');
+  const c = document.getElementById('net'), x = c.getContext('2d'), out = document.getElementById('conn'), hero = c.parentElement;
   const labels = ['Class of 2012','Class of 2016','Class of 2019','Class of 2022','Class of 2026','Bengaluru','Mumbai','Delhi NCR','Pune','Hyderabad','USA','Gandhinagar'];
-  let W, H, nodes = [], edges = new Set(), mouse = null;
+  let W, H, nodes = [], edges = new Set(), mouse = null, lastW = 0;
+  const R = touch ? 110 : 130, LINK = touch ? 120 : 150;
   function init(){
+    lastW = c.clientWidth;
     W = c.width = c.clientWidth*dpr; H = c.height = c.clientHeight*dpr;
-    const n = Math.round(Math.min(140, (W*H)/(dpr*dpr*9000)));
+    const n = Math.round(Math.min(140, Math.max(46, (W*H)/(dpr*dpr*(touch ? 6500 : 9000)))));
     nodes = Array.from({length:n}, () => ({x:Math.random()*W, y:Math.random()*H, l:labels[Math.floor(Math.random()*labels.length)], tw:Math.random()*6}));
     edges.clear(); out.textContent = 0;
   }
-  init(); addEventListener('resize', init);
-  c.parentElement.addEventListener('pointermove', e => {
-    const r = c.getBoundingClientRect(); mouse = {x:(e.clientX-r.left)*dpr, y:(e.clientY-r.top)*dpr};
-    const near = nodes.map((q,i)=>[i,Math.hypot(q.x-mouse.x,q.y-mouse.y)]).filter(a=>a[1]<130*dpr).map(a=>a[0]);
+  function connect(px, py){
+    const near = nodes.map((q,i)=>[i,Math.hypot(q.x-px,q.y-py)]).filter(a=>a[1]<R*dpr).map(a=>a[0]);
     for (let i=0;i<near.length;i++) for (let j=i+1;j<near.length;j++){
       const a = nodes[near[i]], b = nodes[near[j]];
-      if (Math.hypot(a.x-b.x,a.y-b.y) < 150*dpr) edges.add(Math.min(near[i],near[j])+'-'+Math.max(near[i],near[j]));
+      if (Math.hypot(a.x-b.x,a.y-b.y) < LINK*dpr) edges.add(Math.min(near[i],near[j])+'-'+Math.max(near[i],near[j]));
     }
     out.textContent = edges.size;
-  });
-  c.parentElement.addEventListener('pointerleave', () => mouse = null);
+  }
+  init();
+  addEventListener('resize', () => { if (c.clientWidth !== lastW) init(); });
+
+  if (!touch){
+    hero.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(); mouse = {x:(e.clientX-r.left)*dpr, y:(e.clientY-r.top)*dpr}; connect(mouse.x, mouse.y); });
+    hero.addEventListener('pointerleave', () => mouse = null);
+  } else {
+    document.getElementById('hint').textContent = 'Tap the dots, or watch the community connect on its own.';
+    document.getElementById('connLbl').textContent = 'connections made';
+    hero.addEventListener('pointerdown', e => { const r = c.getBoundingClientRect(); mouse = {x:(e.clientX-r.left)*dpr, y:(e.clientY-r.top)*dpr}; connect(mouse.x, mouse.y); });
+    const auto = setInterval(() => {
+      if (edges.size > 240){ clearInterval(auto); return; }
+      const q = nodes[Math.floor(Math.random()*nodes.length)];
+      mouse = {x:q.x, y:q.y}; connect(q.x, q.y);
+    }, reduce ? 99999 : 750);
+  }
+
   function draw(t){
     x.clearRect(0,0,W,H);
     x.lineWidth = 1*dpr; x.strokeStyle = 'rgba(193,92,46,.5)';
@@ -325,12 +398,16 @@ contactSec.addEventListener('pointerleave', () => cur.classList.remove('inv'));
     let hov = null;
     nodes.forEach(q => {
       const d = mouse ? Math.hypot(q.x-mouse.x,q.y-mouse.y) : 1e9;
-      const a = .22 + .1*Math.sin(t/900 + q.tw) + (d < 130*dpr ? .55 : 0);
+      const a = .22 + .1*Math.sin(t/900 + q.tw) + (d < R*dpr ? .55 : 0);
       x.fillStyle = 'rgba(26,31,28,'+Math.min(a,1)+')';
-      x.beginPath(); x.arc(q.x,q.y,(d<130*dpr?3:2)*dpr,0,7); x.fill();
+      x.beginPath(); x.arc(q.x,q.y,(d<R*dpr?3:2)*dpr,0,7); x.fill();
       if (d < 14*dpr) hov = q;
     });
-    if (hov){ x.font = (15*dpr)+"px 'Playpen Sans Deva', cursive"; x.fillStyle = '#c15c2e'; x.fillText(hov.l, hov.x + 12*dpr, hov.y - 10*dpr); }
+    if (hov){
+      x.font = (15*dpr)+"px 'Playpen Sans Deva', cursive"; x.fillStyle = '#c15c2e';
+      const tw = x.measureText(hov.l).width, lx = hov.x + 12*dpr + tw > W ? hov.x - 12*dpr - tw : hov.x + 12*dpr;
+      x.fillText(hov.l, lx, hov.y - 10*dpr);
+    }
     requestAnimationFrame(draw);
   }
   requestAnimationFrame(draw);
@@ -358,33 +435,55 @@ function sizeHz(){
   hz.style.height = (innerHeight + hzDist) + 'px';
 }
 
-/* Generations arc diagram */
+/* Generations arc diagram (horizontal on desktop, vertical on phones) */
 const svg = document.getElementById('arcs'), NS = 'http://www.w3.org/2000/svg';
+const vert = innerWidth < 700;
 const years = []; for (let y = 2008; y <= 2026; y++) years.push(y);
-const X = i => 50 + i * (900 / (years.length - 1)), BASE = 290;
+const BASE = vert ? 110 : 290;
+if (vert) svg.setAttribute('viewBox', '0 0 400 1000');
+const P = i => 50 + i * (900 / (years.length - 1));
 let seed = 7; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
 const pairs = new Set();
 years.forEach((_, i) => { const tries = 2 + Math.floor(rnd()*2); for (let k = 0; k < tries; k++){ const j = Math.floor(rnd()*years.length); if (j !== i) pairs.add(Math.min(i,j)+'-'+Math.max(i,j)); } });
 [0, 4, 8, 12].forEach(i => pairs.add(i+'-'+(years.length-1)));
 const arcs = [...pairs].map(k => k.split('-').map(Number)).sort((a,b) => (a[1]-a[0]) - (b[1]-b[0])).map(([i,j]) => {
-  const x1 = X(i), x2 = X(j), rx = (x2 - x1) / 2, ry = Math.min(rx * .62, 260);
+  const p1 = P(i), p2 = P(j), r = (p2 - p1) / 2, b = Math.min(r * .62, vert ? 270 : 260);
   const p = document.createElementNS(NS, 'path');
-  p.setAttribute('d', `M${x1} ${BASE} A${rx} ${ry} 0 0 1 ${x2} ${BASE}`);
+  p.setAttribute('d', vert ? `M${BASE} ${p1} A${b} ${r} 0 0 1 ${BASE} ${p2}` : `M${p1} ${BASE} A${r} ${b} 0 0 1 ${p2} ${BASE}`);
   p.setAttribute('class', 'arc'); p.setAttribute('pathLength', 1);
   p.style.strokeDasharray = 1; p.style.strokeDashoffset = 1;
   p.dataset.a = i; p.dataset.b = j; svg.appendChild(p); return p;
 });
 const base = document.createElementNS(NS, 'line');
-base.setAttribute('x1', 30); base.setAttribute('x2', 970); base.setAttribute('y1', BASE); base.setAttribute('y2', BASE);
+if (vert){ base.setAttribute('x1', BASE); base.setAttribute('x2', BASE); base.setAttribute('y1', 30); base.setAttribute('y2', 970); }
+else { base.setAttribute('x1', 30); base.setAttribute('x2', 970); base.setAttribute('y1', BASE); base.setAttribute('y2', BASE); }
 base.setAttribute('stroke', 'rgba(26,31,28,.15)'); svg.appendChild(base);
-years.forEach((y, i) => {
+const groups = years.map((y, i) => {
   const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'yr');
-  g.innerHTML = `<rect x="${X(i)-22}" y="${BASE-30}" width="44" height="70" fill="transparent"/><circle cx="${X(i)}" cy="${BASE}" r="4"/>` +
-    ((i % 2 === 0 || i === years.length - 1) ? `<text x="${X(i)}" y="${BASE+30}" text-anchor="middle">${y}</text>` : '');
-  g.addEventListener('pointerenter', () => { g.classList.add('hi'); arcs.forEach(a => { if (+a.dataset.a === i || +a.dataset.b === i) a.classList.add('hi'); }); });
-  g.addEventListener('pointerleave', () => { g.classList.remove('hi'); arcs.forEach(a => a.classList.remove('hi')); });
-  svg.appendChild(g);
+  const showLabel = i % 2 === 0 || i === years.length - 1;
+  g.innerHTML = vert
+    ? `<rect x="${BASE-80}" y="${P(i)-24}" width="120" height="48" fill="transparent"/><circle cx="${BASE}" cy="${P(i)}" r="5"/>` + (showLabel ? `<text x="${BASE-18}" y="${P(i)+6}" text-anchor="end">${y}</text>` : '')
+    : `<rect x="${P(i)-22}" y="${BASE-30}" width="44" height="70" fill="transparent"/><circle cx="${P(i)}" cy="${BASE}" r="4"/>` + (showLabel ? `<text x="${P(i)}" y="${BASE+30}" text-anchor="middle">${y}</text>` : '');
+  svg.appendChild(g); return g;
 });
+function highlight(i, on){
+  groups[i].classList.toggle('hi', on);
+  arcs.forEach(a => { if (+a.dataset.a === i || +a.dataset.b === i) a.classList.toggle('hi', on); });
+}
+let activeYear = -1;
+groups.forEach((g, i) => {
+  if (!touch){
+    g.addEventListener('pointerenter', () => highlight(i, true));
+    g.addEventListener('pointerleave', () => highlight(i, false));
+  } else {
+    g.addEventListener('click', () => {
+      if (activeYear >= 0) highlight(activeYear, false);
+      if (activeYear === i){ activeYear = -1; return; }
+      highlight(i, true); activeYear = i;
+    });
+  }
+});
+if (touch) document.getElementById('arcHint').textContent = 'Tap a year to see its connections';
 
 /* Scroll handler */
 const nav = document.getElementById('nav');
@@ -407,7 +506,7 @@ function onScroll(){
   }
 
   const ar = svg.getBoundingClientRect();
-  const ap = reduce ? 1 : clamp((vh - ar.top) / (vh*.9));
+  const ap = reduce ? 1 : vert ? clamp((vh*.9 - ar.top) / (ar.height*.8)) : clamp((vh - ar.top) / (vh*.9));
   arcs.forEach((a, i) => { const s = (i / arcs.length) * .6; a.style.strokeDashoffset = 1 - seg(ap, s, s + .4); });
 }
 addEventListener('resize', () => { sizeHz(); onScroll(); });
@@ -416,11 +515,11 @@ addEventListener('load', () => { sizeHz(); onScroll(); });
 sizeHz(); onScroll();
 
 /* Reveal on scroll */
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.15});
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
 document.querySelectorAll('.rv').forEach(el => io.observe(el));
 
-/* Magnetic button */
-document.querySelectorAll('.mag').forEach(el => {
+/* Magnetic button (desktop only) */
+if (!touch) document.querySelectorAll('.mag').forEach(el => {
   el.addEventListener('pointermove', e => { const r = el.getBoundingClientRect(); el.style.transform = `translate(${(e.clientX-r.left-r.width/2)*.35}px,${(e.clientY-r.top-r.height/2)*.35}px)`; });
   el.addEventListener('pointerleave', () => el.style.transform = '');
 });
