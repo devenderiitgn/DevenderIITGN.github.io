@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Devender Singh — I bring people together | IIT Gandhinagar</title>
-<meta name="description" content="Devender Singh builds alumni communities, raises funds for students and brings people back together at IIT Gandhinagar.">
+<meta name="description" content="Devender Singh builds alumni communities, raises funds for students and brings people back together at IIT Gandhinagar, including the institute's first-ever ₹1 Crore legacy pledge from the Class of 2016.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Devender Singh — I bring people together">
-<meta property="og:description" content="Alumni relations, fundraising and community building at IIT Gandhinagar.">
-<meta property="og:image" content="https://devenderiitgn.github.io/devender-profile.jpg">
+<meta property="og:description" content="Alumni relations, fundraising and community building at IIT Gandhinagar. Latest: IITGN's first-ever ₹1 Crore legacy pledge.">
+<meta property="og:image" content="https://devenderiitgn.github.io/devender-profile.jpg?v=2">
 <meta property="og:url" content="https://devenderiitgn.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f5f1e8">
@@ -54,6 +54,11 @@ body.ready .hero h1 .ln:nth-child(2) span{transition-delay:.12s}
 .hero-meta{position:absolute;right:6vw;bottom:12vh;text-align:right;font-family:var(--hand);font-size:15px;color:var(--mute);pointer-events:none}
 .hero-meta b{display:block;font-family:'Playfair Display',serif;font-size:44px;color:var(--ink);font-weight:500}
 
+/* New-milestone badge in hero */
+.badge{display:inline-flex;align-items:center;gap:10px;pointer-events:auto;margin-bottom:24px;padding:7px 16px 7px 8px;border:1px solid rgba(193,92,46,.35);border-radius:100px;background:rgba(245,241,232,.85);font-size:13px;font-weight:400;color:var(--ink);transition:background .3s,border-color .3s}
+.badge i{font-style:normal;background:var(--acc);color:#fff;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;border-radius:100px}
+.badge:hover{border-color:var(--acc);background:#fff}
+
 .story{padding:22vh 0 18vh}
 .story-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:6vw;align-items:center}
 @media(max-width:900px){.story-grid{grid-template-columns:1fr}}
@@ -65,6 +70,28 @@ body.ready .hero h1 .ln:nth-child(2) span{transition-delay:.12s}
 .portrait img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transform:scale(1.08);transition:filter .8s,transform 1.2s}
 .portrait:hover img{filter:none;transform:scale(1)}
 @media(hover:none){.portrait img{filter:none;transform:none}}
+
+/* Milestone: ₹1 Crore legacy pledge */
+.milestone{padding:18vh 0 16vh;border-top:1px solid var(--line)}
+.ms-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:6vw;align-items:center}
+.ms-big{font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(72px,10vw,150px);line-height:.9;letter-spacing:-.02em;color:var(--acc);margin-top:18px}
+.ms-big small{display:block;font-size:clamp(26px,2.8vw,40px);color:var(--ink);letter-spacing:0;margin-top:16px;line-height:1.15;max-width:16ch}
+.ms-copy p{color:var(--body);font-size:17px;line-height:1.75;max-width:46ch;margin-top:24px}
+.ms-facts{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin-top:40px;border-top:1px solid var(--line)}
+.ms-facts li{padding:18px 16px 0 0;font-size:14px;line-height:1.5;color:var(--body)}
+.ms-facts b{display:block;font-family:'Playfair Display',serif;font-size:26px;font-weight:500;color:var(--ink);margin-bottom:4px}
+.ms-photo{position:relative;margin:0}
+.ms-photo .frame{border-radius:10px;overflow:hidden;aspect-ratio:3/2;background:var(--bg2);box-shadow:0 30px 60px -30px rgba(26,31,28,.35)}
+.ms-photo img{width:100%;height:100%;object-fit:cover;object-position:center 40%;display:block;transform:scale(1.04);transition:transform 1.2s cubic-bezier(.19,1,.22,1)}
+.ms-photo:hover img{transform:scale(1)}
+.ms-photo figcaption{margin-top:18px;font-family:var(--hand);font-size:16px;color:var(--acc);transform:rotate(-1.5deg);transform-origin:left}
+.ms-tag{position:absolute;top:-24px;right:-18px;z-index:2;background:var(--green);color:var(--cream);width:116px;height:116px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--hand);font-size:14px;line-height:1.3;transform:rotate(8deg);padding:12px}
+.ms-more{margin-top:12vh;padding-top:6vh;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1.6fr;gap:6vw;align-items:start}
+.ms-more .weekend{color:var(--body);font-size:16px;line-height:1.75;margin-top:14px;max-width:38ch}
+.ms-more blockquote{font-family:'Playfair Display',serif;font-style:italic;font-weight:500;font-size:clamp(26px,3vw,44px);line-height:1.3}
+.ms-more cite{display:block;margin-top:18px;font-style:normal;font-family:var(--hand);font-size:17px;color:var(--acc)}
+.ms-more .thanks{margin-top:26px;font-size:14px;line-height:1.7;color:var(--mute);max-width:60ch}
+@media(max-width:900px){.ms-grid,.ms-more{grid-template-columns:1fr;gap:48px}}
 
 .hz{position:relative;border-top:1px solid var(--line)}
 .hz-in{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
@@ -148,11 +175,22 @@ body.ready .hero h1 .ln:nth-child(2) span{transition-delay:.12s}
   .hint{font-size:15px;margin-top:22px;max-width:30ch}
   .hero-meta{top:92px;bottom:auto;left:6vw;right:auto;text-align:left;font-size:14px}
   .hero-meta b{font-size:30px}
+  .badge{font-size:12px;margin-bottom:18px}
 
   .story{padding:13vh 0 11vh}
   .story-grid{gap:44px}
   .lit{font-size:clamp(26px,7.4vw,36px);margin-top:18px}
   .portrait{max-width:440px;aspect-ratio:4/4.6}
+
+  .milestone{padding:11vh 0 10vh}
+  .ms-big{font-size:clamp(64px,19vw,96px)}
+  .ms-big small{font-size:clamp(24px,7vw,32px)}
+  .ms-copy p{font-size:16px}
+  .ms-facts{grid-template-columns:1fr}
+  .ms-facts li{padding:16px 0;border-bottom:1px solid var(--line)}
+  .ms-tag{width:92px;height:92px;font-size:12px;top:-18px;right:-6px}
+  .ms-more{margin-top:8vh;padding-top:5vh}
+  .ms-more blockquote{font-size:clamp(24px,6.8vw,32px)}
 
   .hz-in{padding:11vh 0 4vh}
   .hz-head{margin-bottom:4vh}
@@ -200,7 +238,7 @@ body.ready .hero h1 .ln:nth-child(2) span{transition-delay:.12s}
 <nav id="nav">
   <a href="#top" class="logo">Devender<span>.</span></a>
   <div class="links">
-    <a href="#story">Story</a><a href="#work">Work</a><a href="#contact">Contact</a>
+    <a href="#story">Story</a><a href="#milestone">Milestone</a><a href="#work">Work</a><a href="#contact">Contact</a>
     <a href="https://www.linkedin.com/in/devender-singh-601b84292/" class="cv" target="_blank" rel="noopener">LinkedIn ↗</a>
   </div>
 </nav>
@@ -208,6 +246,7 @@ body.ready .hero h1 .ln:nth-child(2) span{transition-delay:.12s}
 <section class="hero" id="top">
   <canvas id="net"></canvas>
   <div class="hero-copy">
+    <a href="#milestone" class="badge"><i>New</i>₹1 Crore pledged by the Class of 2016 →</a>
     <div class="kick">Alumni relations · Fundraising · Community — IIT Gandhinagar</div>
     <h1><span class="ln"><span>I bring people</span></span><span class="ln"><span><em>together.</em></span></span></h1>
     <p class="hint" id="hint">Move your cursor across the dots. Every connection you make stays.</p>
@@ -221,7 +260,42 @@ body.ready .hero h1 .ln:nth-child(2) span{transition-delay:.12s}
       <div class="kick">The story</div>
       <p class="lit">I'm Devender. A mathematician from Charkhi Dadri, Haryana, who cracked IIT JAM with AIR 311 and came to IIT Gandhinagar. Then I stayed, to keep every generation of IITGN connected: to each other, and to home.</p>
     </div>
-    <div class="portrait rv"><img src="devender-profile.jpg" alt="Devender Singh on the IIT Gandhinagar campus"></div>
+    <div class="portrait rv"><img src="devender-profile.jpg?v=2" alt="Devender Singh on the IIT Gandhinagar campus"></div>
+  </div>
+</section>
+
+<section class="milestone" id="milestone">
+  <div class="wrap">
+    <div class="ms-grid">
+      <div class="ms-copy">
+        <div class="kick rv">Latest · Homecoming 2026</div>
+        <h2 class="ms-big rv">₹1 Crore<small>IIT Gandhinagar's first-ever legacy pledge.</small></h2>
+        <p class="rv">At their Decennial Reunion, the Class of 2016 came together to pledge ₹1 Crore toward the institute's future, a benchmark no batch had set before. When an institution is only eighteen years old, there are no endowment traditions to inherit. The batch that built campus culture as students came back a decade later to build its giving culture from the ground up.</p>
+        <p class="rv">I guided the campaign from early conversations across time zones to the moment it became real on stage. It has been one of the most rewarding journeys of my career in advancement.</p>
+        <ul class="ms-facts rv">
+          <li><b>Class of 2016</b>Decennial Reunion</li>
+          <li><b>₹1 Cr</b>The first legacy pledge in IITGN's history</li>
+          <li><b>1st</b>Alumni tree plantation, a new IITGN tradition</li>
+        </ul>
+      </div>
+      <figure class="ms-photo rv">
+        <span class="ms-tag">A first for IITGN</span>
+        <div class="frame"><img src="class-of-2016-pledge.jpg" alt="The IIT Gandhinagar Class of 2016 on stage holding the ₹1 Crore pledge cheque at Homecoming 2026" loading="lazy"></div>
+        <figcaption>The Class of 2016, on stage with their ₹1 Crore pledge.</figcaption>
+      </figure>
+    </div>
+
+    <div class="ms-more">
+      <div class="rv">
+        <div class="kick">The weekend</div>
+        <p class="weekend">Trees planted in the name of the Class of 2016, the YAEA 2025 awards, class stories in the auditorium, Hallabol, the Gala Dinner and bonfire, the Archives Exhibition, and one more visit to the Visat Campus. A reminder of why people always find their way back home.</p>
+      </div>
+      <div class="rv">
+        <blockquote>Young institutions don't have to wait decades to make history.</blockquote>
+        <cite>— on the Class of 2016</cite>
+        <p class="thanks">With gratitude to every member of the Class of 2016 for leading from the front; to Prof. Rajat Moona, Prof. Dalvi, Prof. Pratik and Prof. Leslee Lazar for championing bold ideas; and to Rishiraj and our volunteers at IITGN Alumni Relations who made Homecoming 2026 happen.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -255,8 +329,8 @@ body.ready .hero h1 .ln:nth-child(2) span{transition-delay:.12s}
         <div><div class="top"><span>03</span><span>Reunions</span></div>
         <h3>Giving alumni a reason to come home.</h3></div>
         <div class="bottom">
-          <div><div class="stat">1st</div><div class="statl">Alumni Hallabol, a sports homecoming</div></div>
-          <p>Alumni vs students on the field, ₹60K+ in alumni-sponsored prizes, and batch reunions that bring classes back together.</p>
+          <div><div class="stat">₹1 Cr</div><div class="statl">pledged by the Class of 2016 at their Decennial Homecoming</div></div>
+          <p>Batch reunions, the first-ever Alumni Hallabol with ₹60K+ in alumni-sponsored prizes, and a new alumni tree plantation tradition.</p>
         </div>
       </article>
       <article class="cardx c-paper">
@@ -305,7 +379,7 @@ body.ready .hero h1 .ln:nth-child(2) span{transition-delay:.12s}
 <section class="impact">
   <div class="wrap">
     <div class="kick">So far</div>
-    <p class="lit">That's <b class="n">₹50L+</b> raised from alumni, <b class="n">7</b> new scholarships, <b class="n">₹1.55 Cr+</b> in scholarships made visible to <b class="n">160+</b> students, <b class="n">~₹3.5 Cr</b> in CSR support on the way, and <b class="n">5,400</b> alumni I keep in touch with.</p>
+    <p class="lit">That's IITGN's first-ever <b class="n">₹1 Cr</b> legacy pledge, <b class="n">₹50L+</b> raised from alumni, <b class="n">7</b> new scholarships, <b class="n">₹1.55 Cr+</b> in scholarships made visible to <b class="n">160+</b> students, <b class="n">~₹3.5 Cr</b> in CSR support on the way, and <b class="n">5,400</b> alumni I keep in touch with.</p>
   </div>
 </section>
 
@@ -344,7 +418,7 @@ requestAnimationFrame(() => setTimeout(() => document.body.classList.add('ready'
 const cur = document.getElementById('cur');
 if (!touch){
   addEventListener('pointermove', e => { cur.style.left = e.clientX+'px'; cur.style.top = e.clientY+'px'; });
-  document.querySelectorAll('a,.cardx').forEach(el => {
+  document.querySelectorAll('a,.cardx,.ms-photo').forEach(el => {
     el.addEventListener('pointerenter', () => cur.classList.add('big'));
     el.addEventListener('pointerleave', () => cur.classList.remove('big'));
   });
